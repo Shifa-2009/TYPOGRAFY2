@@ -1,0 +1,39 @@
+<html> 
+<head>
+    <title>Bootstrap Typography example</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Heding List</h1>
+        <h1 class="display-1">Shifa</h1>
+        <h1 class="display-2">is</h1>
+        <h1 class="display-3">a Basketball</h1>
+        <h1 class="display-4">fan</h1>
+
+    </div>
+
+    <div class="container">
+        <h1>Whats your LOVE LANGUGE ?<br><small class="text-muted">Tomorrow by together (TXT)</small></h1>
+
+        <dl>
+            <dt>Manga i read</dt>
+            <dd>Oshi no ko (My Star)</dd>
+        </dl>
+
+    </div>
+    </body>
+</html>
+
+        
+
+        
+        
